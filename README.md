@@ -1,0 +1,1 @@
+# smartcut-ai-icons
