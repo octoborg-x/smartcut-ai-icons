@@ -1,1 +1,1 @@
-# smartcut-ai-icons
+# SmartCutAI icon package
